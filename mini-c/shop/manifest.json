@@ -1,0 +1,257 @@
+{
+  "shop_ski_rack": {
+    "file": "art/shop_ski_rack.png",
+    "pixels": [
+      245,
+      262
+    ],
+    "world": [
+      28,
+      30
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_poles": {
+    "file": "art/shop_poles.png",
+    "pixels": [
+      184,
+      274
+    ],
+    "world": [
+      14,
+      21
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_boot_shelf": {
+    "file": "art/shop_boot_shelf.png",
+    "pixels": [
+      221,
+      259
+    ],
+    "world": [
+      25,
+      29
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_jackets": {
+    "file": "art/shop_jackets.png",
+    "pixels": [
+      263,
+      241
+    ],
+    "world": [
+      30,
+      27
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_counter": {
+    "file": "art/shop_counter.png",
+    "pixels": [
+      273,
+      186
+    ],
+    "world": [
+      24,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_till": {
+    "file": "art/shop_till.png",
+    "pixels": [
+      254,
+      252
+    ],
+    "world": [
+      24,
+      26
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_goggles": {
+    "file": "art/shop_goggles.png",
+    "pixels": [
+      253,
+      248
+    ],
+    "world": [
+      24,
+      24
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_fitting_bench": {
+    "file": "art/shop_fitting_bench.png",
+    "pixels": [
+      261,
+      169
+    ],
+    "world": [
+      24,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_tuning_bench": {
+    "file": "art/shop_tuning_bench.png",
+    "pixels": [
+      303,
+      219
+    ],
+    "world": [
+      40,
+      29
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_pegboard": {
+    "file": "art/shop_pegboard.png",
+    "pixels": [
+      229,
+      230
+    ],
+    "world": [
+      22,
+      22
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_iron": {
+    "file": "art/shop_iron.png",
+    "pixels": [
+      257,
+      162
+    ],
+    "world": [
+      7,
+      4
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_tool_chest": {
+    "file": "art/shop_tool_chest.png",
+    "pixels": [
+      237,
+      243
+    ],
+    "world": [
+      16,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_poster": {
+    "file": "art/shop_poster.png",
+    "pixels": [
+      218,
+      258
+    ],
+    "world": [
+      16,
+      19
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_crossed_skis": {
+    "file": "art/shop_crossed_skis.png",
+    "pixels": [
+      181,
+      269
+    ],
+    "world": [
+      16,
+      24
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_helmets": {
+    "file": "art/shop_helmets.png",
+    "pixels": [
+      228,
+      277
+    ],
+    "world": [
+      23,
+      28
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_mat": {
+    "file": "art/shop_mat.png",
+    "pixels": [
+      251,
+      179
+    ],
+    "world": [
+      22,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_hand_me_downs": {
+    "file": "art/shop_hand_me_downs.png",
+    "pixels": [
+      109,
+      273
+    ],
+    "world": [
+      10,
+      25
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  }
+}
