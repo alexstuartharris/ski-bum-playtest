@@ -1,0 +1,242 @@
+{
+  "apt_bed": {
+    "file": "art/apt_bed.png",
+    "pixels": [
+      176,
+      266
+    ],
+    "world": [
+      24,
+      37
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_nightstand": {
+    "file": "art/apt_nightstand.png",
+    "pixels": [
+      182,
+      242
+    ],
+    "world": [
+      14,
+      19
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_boxes": {
+    "file": "art/apt_boxes.png",
+    "pixels": [
+      208,
+      234
+    ],
+    "world": [
+      15,
+      17
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_guitar": {
+    "file": "art/apt_guitar.png",
+    "pixels": [
+      138,
+      272
+    ],
+    "world": [
+      12,
+      23
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_fridge": {
+    "file": "art/apt_fridge.png",
+    "pixels": [
+      166,
+      262
+    ],
+    "world": [
+      16,
+      26
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_sink": {
+    "file": "art/apt_sink.png",
+    "pixels": [
+      230,
+      263
+    ],
+    "world": [
+      16,
+      18
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_stove": {
+    "file": "art/apt_stove.png",
+    "pixels": [
+      209,
+      268
+    ],
+    "world": [
+      14,
+      18
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_table": {
+    "file": "art/apt_table.png",
+    "pixels": [
+      248,
+      258
+    ],
+    "world": [
+      18,
+      19
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_sofa": {
+    "file": "art/apt_sofa.png",
+    "pixels": [
+      289,
+      219
+    ],
+    "world": [
+      30,
+      23
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_chair": {
+    "file": "art/apt_chair.png",
+    "pixels": [
+      155,
+      243
+    ],
+    "world": [
+      9,
+      14
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_plant": {
+    "file": "art/apt_plant.png",
+    "pixels": [
+      230,
+      247
+    ],
+    "world": [
+      16,
+      17
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_bookcase": {
+    "file": "art/apt_bookcase.png",
+    "pixels": [
+      193,
+      260
+    ],
+    "world": [
+      19,
+      25
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_rack": {
+    "file": "art/apt_rack.png",
+    "pixels": [
+      238,
+      251
+    ],
+    "world": [
+      25,
+      26
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_skis": {
+    "file": "art/apt_skis.png",
+    "pixels": [
+      109,
+      273
+    ],
+    "world": [
+      10,
+      25
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_boots": {
+    "file": "art/apt_boots.png",
+    "pixels": [
+      236,
+      219
+    ],
+    "world": [
+      11,
+      10
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apt_pack": {
+    "file": "art/apt_pack.png",
+    "pixels": [
+      206,
+      254
+    ],
+    "world": [
+      11,
+      14
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  }
+}
