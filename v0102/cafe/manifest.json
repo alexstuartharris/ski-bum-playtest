@@ -1,0 +1,242 @@
+{
+  "cafe_counter": {
+    "file": "art/cafe_counter.png",
+    "pixels": [
+      263,
+      217
+    ],
+    "world": [
+      22,
+      18
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_till": {
+    "file": "art/cafe_till.png",
+    "pixels": [
+      263,
+      262
+    ],
+    "world": [
+      22,
+      22
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_pastry_case": {
+    "file": "art/cafe_pastry_case.png",
+    "pixels": [
+      265,
+      278
+    ],
+    "world": [
+      22,
+      23
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_sink": {
+    "file": "art/cafe_sink.png",
+    "pixels": [
+      263,
+      263
+    ],
+    "world": [
+      22,
+      22
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_espresso": {
+    "file": "art/cafe_espresso.png",
+    "pixels": [
+      263,
+      268
+    ],
+    "world": [
+      14,
+      14
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_grinder": {
+    "file": "art/cafe_grinder.png",
+    "pixels": [
+      147,
+      274
+    ],
+    "world": [
+      6,
+      11
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_brewer": {
+    "file": "art/cafe_brewer.png",
+    "pixels": [
+      195,
+      249
+    ],
+    "world": [
+      8,
+      10
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_latte": {
+    "file": "art/cafe_latte.png",
+    "pixels": [
+      220,
+      193
+    ],
+    "world": [
+      5,
+      4
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_table_set": {
+    "file": "art/cafe_table_set.png",
+    "pixels": [
+      229,
+      273
+    ],
+    "world": [
+      19,
+      23
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_table": {
+    "file": "art/cafe_table.png",
+    "pixels": [
+      229,
+      233
+    ],
+    "world": [
+      19,
+      19
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_chair": {
+    "file": "art/cafe_chair.png",
+    "pixels": [
+      172,
+      262
+    ],
+    "world": [
+      10,
+      15
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_booth": {
+    "file": "art/cafe_booth.png",
+    "pixels": [
+      272,
+      255
+    ],
+    "world": [
+      26,
+      24
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_noticeboard": {
+    "file": "art/cafe_noticeboard.png",
+    "pixels": [
+      263,
+      242
+    ],
+    "world": [
+      24,
+      22
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_menu": {
+    "file": "art/cafe_menu.png",
+    "pixels": [
+      240,
+      257
+    ],
+    "world": [
+      20,
+      21
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_shelves": {
+    "file": "art/cafe_shelves.png",
+    "pixels": [
+      246,
+      280
+    ],
+    "world": [
+      24,
+      27
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_pothos": {
+    "file": "art/cafe_pothos.png",
+    "pixels": [
+      252,
+      271
+    ],
+    "world": [
+      15,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  }
+}

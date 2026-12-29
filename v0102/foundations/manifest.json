@@ -1,0 +1,422 @@
+{
+  "apartment_floor": {
+    "file": "art/apartment_floor.png",
+    "pixels": [
+      192,
+      192
+    ],
+    "world": [
+      64,
+      64
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "apartment_wall": {
+    "file": "art/apartment_wall.png",
+    "pixels": [
+      96,
+      96
+    ],
+    "world": [
+      32,
+      32
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "apartment_rail": {
+    "file": "art/apartment_rail.png",
+    "pixels": [
+      24,
+      48
+    ],
+    "world": [
+      8,
+      16
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "cafe_floor": {
+    "file": "art/cafe_floor.png",
+    "pixels": [
+      192,
+      192
+    ],
+    "world": [
+      64,
+      64
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "cafe_wall": {
+    "file": "art/cafe_wall.png",
+    "pixels": [
+      96,
+      96
+    ],
+    "world": [
+      32,
+      32
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "cafe_rail": {
+    "file": "art/cafe_rail.png",
+    "pixels": [
+      24,
+      48
+    ],
+    "world": [
+      8,
+      16
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "shop_floor": {
+    "file": "art/shop_floor.png",
+    "pixels": [
+      192,
+      192
+    ],
+    "world": [
+      64,
+      64
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "shop_wall": {
+    "file": "art/shop_wall.png",
+    "pixels": [
+      96,
+      96
+    ],
+    "world": [
+      32,
+      32
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "shop_rail": {
+    "file": "art/shop_rail.png",
+    "pixels": [
+      24,
+      48
+    ],
+    "world": [
+      8,
+      16
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "library_floor": {
+    "file": "art/library_floor.png",
+    "pixels": [
+      192,
+      192
+    ],
+    "world": [
+      64,
+      64
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "library_wall": {
+    "file": "art/library_wall.png",
+    "pixels": [
+      96,
+      96
+    ],
+    "world": [
+      32,
+      32
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "library_rail": {
+    "file": "art/library_rail.png",
+    "pixels": [
+      24,
+      48
+    ],
+    "world": [
+      8,
+      16
+    ],
+    "anchor": [
+      0,
+      0
+    ]
+  },
+  "apartment_window": {
+    "file": "art/apartment_window.png",
+    "pixels": [
+      232,
+      234
+    ],
+    "world": [
+      20,
+      20
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_window": {
+    "file": "art/cafe_window.png",
+    "pixels": [
+      238,
+      249
+    ],
+    "world": [
+      20,
+      21
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_window": {
+    "file": "art/shop_window.png",
+    "pixels": [
+      253,
+      228
+    ],
+    "world": [
+      22,
+      20
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_window": {
+    "file": "art/library_window.png",
+    "pixels": [
+      243,
+      241
+    ],
+    "world": [
+      22,
+      22
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apartment_door": {
+    "file": "art/apartment_door.png",
+    "pixels": [
+      221,
+      264
+    ],
+    "world": [
+      23,
+      28
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_door": {
+    "file": "art/cafe_door.png",
+    "pixels": [
+      240,
+      265
+    ],
+    "world": [
+      25,
+      28
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_door": {
+    "file": "art/shop_door.png",
+    "pixels": [
+      237,
+      267
+    ],
+    "world": [
+      25,
+      28
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_door": {
+    "file": "art/library_door.png",
+    "pixels": [
+      261,
+      266
+    ],
+    "world": [
+      27,
+      28
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "apartment_light": {
+    "file": "art/apartment_light.png",
+    "pixels": [
+      154,
+      199
+    ],
+    "world": [
+      9,
+      12
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cafe_light": {
+    "file": "art/cafe_light.png",
+    "pixels": [
+      184,
+      223
+    ],
+    "world": [
+      14,
+      17
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "shop_light": {
+    "file": "art/shop_light.png",
+    "pixels": [
+      192,
+      219
+    ],
+    "world": [
+      13,
+      15
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_light": {
+    "file": "art/library_light.png",
+    "pixels": [
+      216,
+      198
+    ],
+    "world": [
+      13,
+      12
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "pine_stairs": {
+    "file": "art/pine_stairs.png",
+    "pixels": [
+      208,
+      265
+    ],
+    "world": [
+      28,
+      36
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "cedar_stairs": {
+    "file": "art/cedar_stairs.png",
+    "pixels": [
+      228,
+      264
+    ],
+    "world": [
+      31,
+      36
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "coir_mat": {
+    "file": "art/coir_mat.png",
+    "pixels": [
+      211,
+      128
+    ],
+    "world": [
+      15,
+      9
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "woven_rug": {
+    "file": "art/woven_rug.png",
+    "pixels": [
+      273,
+      169
+    ],
+    "world": [
+      37,
+      23
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  }
+}

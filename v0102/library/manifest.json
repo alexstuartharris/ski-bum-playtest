@@ -1,0 +1,261 @@
+{
+  "library_stacks": {
+    "file": "art/library_stacks.png",
+    "pixels": [
+      222,
+      273
+    ],
+    "world": [
+      24,
+      30
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_low_shelf": {
+    "file": "art/library_low_shelf.png",
+    "pixels": [
+      275,
+      193
+    ],
+    "world": [
+      28,
+      20
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_desk": {
+    "file": "art/library_desk.png",
+    "pixels": [
+      288,
+      245
+    ],
+    "world": [
+      30,
+      26
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_cart": {
+    "file": "art/library_cart.png",
+    "pixels": [
+      233,
+      239
+    ],
+    "world": [
+      16,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_fireplace": {
+    "file": "art/library_fireplace.png",
+    "pixels": [
+      293,
+      265
+    ],
+    "world": [
+      32,
+      29
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_teal_chair": {
+    "file": "art/library_teal_chair.png",
+    "pixels": [
+      265,
+      235
+    ],
+    "world": [
+      16,
+      14
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_orange_chair": {
+    "file": "art/library_orange_chair.png",
+    "pixels": [
+      264,
+      234
+    ],
+    "world": [
+      16,
+      14
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_coffee_table": {
+    "file": "art/library_coffee_table.png",
+    "pixels": [
+      255,
+      201
+    ],
+    "world": [
+      14,
+      11
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_study_table": {
+    "file": "art/library_study_table.png",
+    "pixels": [
+      306,
+      200
+    ],
+    "world": [
+      30,
+      20
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_chair": {
+    "file": "art/library_chair.png",
+    "pixels": [
+      163,
+      264
+    ],
+    "world": [
+      10,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_pod": {
+    "file": "art/library_pod.png",
+    "pixels": [
+      238,
+      286
+    ],
+    "world": [
+      25,
+      30
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_plant": {
+    "file": "art/library_plant.png",
+    "pixels": [
+      249,
+      297
+    ],
+    "world": [
+      14,
+      17
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_cedar_bowl": {
+    "file": "art/library_cedar_bowl.png",
+    "pixels": [
+      285,
+      253
+    ],
+    "world": [
+      24,
+      21
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_inlet": {
+    "file": "art/library_inlet.png",
+    "pixels": [
+      284,
+      253
+    ],
+    "world": [
+      22,
+      20
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_vitrine": {
+    "file": "art/library_vitrine.png",
+    "pixels": [
+      283,
+      275
+    ],
+    "world": [
+      16,
+      16
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_bike_rack": {
+    "file": "art/library_bike_rack.png",
+    "pixels": [
+      283,
+      162
+    ],
+    "world": [
+      24,
+      14
+    ],
+    "anchor": [
+      0.5,
+      1
+    ]
+  },
+  "library_exterior": {
+    "file": "art/library_exterior.png",
+    "pixels": [
+      1682,
+      585
+    ],
+    "world": [
+      176,
+      61
+    ],
+    "anchor": [
+      0.5,
+      1
+    ],
+    "entryFromTopLeft": [
+      695,
+      578
+    ]
+  }
+}
