@@ -1,0 +1,114 @@
+<!doctype html>
+<script type="module" crossorigin src="./assets/index-DlRQed9z.js"></script>
+<meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ski Bum</title
+><link rel="icon" href="data:," />
+<style>
+  body {
+    margin: 0;
+    background: #16273a;
+    color: #fff3c4;
+    font: bold 14px monospace;
+    text-align: center;
+  }
+  header,
+  footer {
+    line-height: 44px;
+  }
+  b {
+    color: #ff9462;
+    font-size: 20px;
+  }
+  canvas {
+    max-width:100vw;
+    display: block;
+    margin: auto;
+    image-rendering: pixelated;
+  }
+#pad{display:none}
+@media(pointer:coarse),(max-width:700px){
+header{font-size:min(14px,3.55vw)}
+#pad{display:flex;align-items:center;justify-content:space-evenly;margin:16px auto;max-width:480px;touch-action:none;user-select:none;-webkit-user-select:none}
+#pad div{display:grid;grid-template-columns:repeat(3,52px);gap:4px}
+button{height:52px;border:0;border-radius:12px;background:#40596b;color:#fff3c4;font:bold 22px monospace;touch-action:none;-webkit-touch-callout:none}
+button:active{background:#e77856}
+#talk{width:76px;height:76px;border-radius:50%;background:#cf5146;box-shadow:0 5px #822e36;font-size:17px}
+footer{font-size:11px;line-height:20px}footer span{display:none}
+}#skins{font:bold 13px monospace;width:76px;height:46px;margin-top:6px;background:#34735b}
+#pad aside{display:flex;flex-direction:column;align-items:center}
+#pad br{display:none}
+#go,#edge{display:none}
+.ski:not(.paused) #pad div{grid-template-columns:repeat(2,min(20vw,84px))}
+.ski:not(.paused) #pad div :is(i,[data-dir=UP],[data-dir=DOWN]),.ski:not(.paused) #menu{display:none}
+.ski:not(.paused) #pad div button{height:92px}
+.ski:not(.paused) #edge{display:block;background:#c34242;width:96px;height:92px;font-size:19px}
+.ski:not(.paused) #talk{height:42px;border-radius:10px;margin-bottom:12px;background:#40596b;box-shadow:none}
+.ski:not(.paused) #go{display:block;margin-top:10px;width:96px;background:#34735b}
+#pad .launch{font-size:16px;background:#34735b}
+#slope,#jump,.ski:not(.paused) main canvas:not(#slope){display:none}
+.ski:not(.paused) #slope{display:block}
+#pad{margin:6px auto}
+.ski:not(.paused) #pad aside{display:grid;grid-template-columns:repeat(2,min(22vw,84px));gap:5px}
+.ski:not(.paused) #pad aside button:not([hidden]){width:100%;height:48px;font-size:15px;margin:0}
+.ski:not(.paused) #pad aside #jump{display:block;background:#cf6929}
+.ski:not(.paused) #pad aside #edge,.ski:not(.paused) #pad aside #jump{height:74px}
+.ski:not(.paused) #go{grid-area:1/2}
+@media(max-height:500px){
+header,footer{font-size:11px;line-height:20px}
+#pad{zoom:.83}
+}
+</style>
+<header><b>SKI BUM</b> / Mini Squamish · C</header>
+<main><canvas id="slope"></canvas></main>
+<section id="pad"><div><i></i><button data-dir="UP">▲</button><i></i><button data-dir="LEFT">◀</button><i></i><button data-dir="RIGHT">▶</button><i></i><button data-dir="DOWN">▼</button></div><aside><button id="talk">TALK</button><br><button id="menu" style="margin-top:12px;font-size:16px;width:76px">MENU</button><button hidden id="skins">SKINS OFF</button><button id="jump">JUMP</button><button id="edge" data-dir="DOWN">BRAKE</button><button id="go" data-dir="UP">GO</button></aside></section><footer>
+  <span>Ski: ↑ go ↓ brake · Space jump · K skins · WASD / Arrows · Shift run · E interact · M menu ·</span>
+  <a style="color: inherit" href="https://www.openstreetmap.org/copyright"
+    >© OpenStreetMap contributors</a
+  >
+ · <a style="color:inherit" target="_blank" href="./credits.html">Map credits</a></footer>
+<style>
+#winter{position:fixed;right:5px;top:3px;z-index:5;text-align:left;color:#ffdfa1;font:600 13px system-ui}
+#winter summary{cursor:pointer;list-style:none;background:#30465d;border-radius:13px;padding:8px 10px;width:max-content;margin-left:auto;font-size:17px}
+#winter section{background:#102035f5;padding:10px 15px;border-radius:13px;margin-top:4px;box-shadow:0 8px 30px #00112470;max-height:50vh;overflow:auto}
+#winter label{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px}
+#winter input{accent-color:#ffbe68;height:26px;width:114px}
+#winter input[type=checkbox]{width:22px}
+#winter small{color:#bbcee2;letter-spacing:1px}
+</style>
+<details id="winter" hidden><summary aria-label="Lighting controls">☀</summary>
+<section><small>WINTER LIGHT · 0.9</small>
+<label>Daylight <input id="daylight" type="range" value="98"></label>
+<label>Snowfall <input id="snowfall" type="range" value="37"></label>
+<label>Wetness <input id="wetness" type="range" value="6"></label>
+<label>Streetlights <input id="lamps" type="checkbox" checked></label>
+<label>Café lamp <input id="west" type="checkbox" checked></label>
+<label>Effects <input id="effects" type="checkbox" checked></label>
+</section></details>
+<style>
+#dev{position:fixed;left:4px;top:4px;z-index:6;text-align:left;font:600 13px system-ui}
+#dev summary,#dev button{cursor:pointer;color:#ffe0a7;background:#30465d;border-radius:10px;padding:7px;font:inherit;height:auto;width:max-content}
+#dev section,#dev nav{background:#102035f5;padding:7px;display:grid;grid-template-columns:1fr auto;gap:5px;align-items:center;border-radius:10px;max-height:min(40vh,calc(100dvh - 320px));overflow:auto;touch-action:pan-y}
+#dev nav{display:flex;flex-wrap:wrap;width:219px}
+#dev label{display:block}
+#dev output{float:right;color:#91ecd4}
+#dev input{display:block;margin:0;width:100%;height:26px;accent-color:#ffbe68}
+#dev select{font-size:16px;max-width:130px}
+#dev small{grid-column:1/-1}
+@media(max-width:490px){
+  body:not(.ski) header{padding-left:56px;font-size:3vw}
+  body:not(.ski) header b{font-size:3.6vw}
+  #dev summary{font-size:11px;padding:6px}
+}
+@media(max-height:510px){#dev section,#dev nav{max-height:30vh}}
+@media(pointer:coarse),(max-width:700px){#dev section,#dev nav{width:min(37vw,190px);font-size:12px}
+#dev section{max-height:clamp(78px,calc(44dvh - 125px),230px);grid-template-columns:minmax(0,1fr) auto}
+#dev section>label:first-of-type,#dev select{grid-column:1/-1}
+#dev button{padding:6px;font-size:11px}
+#dev output{display:block;float:none}
+#dev input{min-width:0}
+#dev nav{gap:3px}}
+@media(max-height:510px){#dev section,#dev nav{width:180px}#dev section{max-height:18vh}}
+</style>
+<details id="dev"  hidden><summary>Dev · Scale</summary>
+<section><small>CALIBRATION · 0.9</small><label>Pixels / tile</label><select aria-label="Pixels per tile" name="density"><option value="0">Original</option><option>16</option><option>24</option><option>32</option><option>48</option></select></section>
+<nav><button id="original">All 100%</button><button id="recommended">Restore approved defaults</button><button id="export">Export JSON</button></nav>
+</details>
